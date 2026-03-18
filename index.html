@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarika Jivrajika — Full Stack · GenAI · ML</title>
+<meta name="description" content="Sarika Jivrajika — Full Stack Developer (MERN), GenAI & ML Engineer. Pre-final year CS student at Jain University, Bengaluru. Open to Full-Time & Internship 2026.">
+<meta name="keywords" content="Sarika Jivrajika, Full Stack Developer, GenAI, ML Engineer, React, Node.js, LangChain, Bengaluru">
+<meta property="og:title" content="Sarika Jivrajika — Full Stack · GenAI · ML">
+<meta property="og:description" content="I build products, not just projects. Full Stack + GenAI + ML — all three.">
+<meta name="author" content="Sarika Jivrajika">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+--bg:#0a0a0a;
+--bg2:#111111;
+--bg3:#1a1a1a;
+--accent:#c084fc;
+--accent2:#818cf8;
+--text:#f5f5f5;
+--muted:#888;
+--border:#2a2a2a;
+--green:#4ade80;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'DM Mono','Courier New',monospace;overflow-x:hidden}
+.cursor{width:8px;height:8px;background:var(--accent);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transition:transform 0.1s;mix-blend-mode:difference}
+.cursor-ring{width:32px;height:32px;border:1px solid var(--accent);border-radius:50%;position:fixed;pointer-events:none;z-index:9998;transition:all 0.15s ease;mix-blend-mode:difference}
+
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 4rem;display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,0.8);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-logo{font-family:'Syne','Arial Black',sans-serif;font-weight:800;font-size:1.1rem;color:var(--accent);letter-spacing:-0.02em}
+.nav-links{display:flex;gap:2.5rem}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:0.75rem;letter-spacing:0.1em;transition:color 0.2s;text-transform:uppercase}
+.nav-links a:hover{color:var(--text)}
+.nav-links a.active{color:var(--accent)}
+
+section{min-height:100vh;padding:8rem 4rem 4rem}
+
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;min-height:100vh;padding-top:6rem}
+.hero-left{padding-top:2rem}
+.hero-tag{font-size:0.7rem;letter-spacing:0.2em;color:var(--accent);text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:0.5rem}
+.hero-tag::before{content:'';width:24px;height:1px;background:var(--accent)}
+.hero-name{font-family:'Syne','Arial Black',sans-serif;font-size:clamp(2.5rem,5vw,4.5rem);font-weight:800;line-height:1;letter-spacing:-0.03em;margin-bottom:1rem}
+.hero-name span{color:var(--accent)}
+.hero-tagline{font-size:0.85rem;color:var(--muted);line-height:1.8;margin-bottom:2rem;max-width:480px}
+.hero-tagline strong{color:var(--text);font-weight:400}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap}
+.btn-primary{background:var(--accent);color:#000;padding:0.75rem 1.75rem;font-family:'DM Mono','Courier New',monospace;font-size:0.75rem;letter-spacing:0.05em;border:none;cursor:pointer;transition:all 0.2s;font-weight:500;text-decoration:none;display:inline-block}
+.btn-primary:hover{background:var(--text)}
+.btn-secondary{background:transparent;color:var(--text);padding:0.75rem 1.75rem;font-family:'DM Mono','Courier New',monospace;font-size:0.75rem;letter-spacing:0.05em;border:1px solid var(--border);cursor:pointer;transition:all 0.2s;text-decoration:none;display:inline-block}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent)}
+
+.hero-right{position:relative}
+.hero-card{background:var(--bg2);border:1px solid var(--border);padding:2rem;position:relative;overflow:hidden}
+.hero-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.status-dot{width:8px;height:8px;background:var(--green);border-radius:50%;display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
+.status-line{display:flex;align-items:center;gap:0.5rem;font-size:0.7rem;color:var(--green);margin-bottom:1.5rem;letter-spacing:0.1em}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.stat{background:var(--bg3);padding:1rem}
+.stat-num{font-family:'Syne','Arial Black',sans-serif;font-size:1.8rem;font-weight:800;color:var(--accent);line-height:1}
+.stat-label{font-size:0.65rem;color:var(--muted);margin-top:4px;letter-spacing:0.08em;text-transform:uppercase}
+.tech-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:0.4rem}
+.pill{font-size:0.6rem;padding:0.3rem 0.5rem;background:var(--bg3);border:1px solid var(--border);color:var(--muted);letter-spacing:0.03em;text-align:center}
+
+.section-tag{font-size:0.7rem;letter-spacing:0.2em;color:var(--accent);text-transform:uppercase;margin-bottom:1rem;display:flex;align-items:center;gap:0.5rem}
+.section-tag::before{content:'';width:24px;height:1px;background:var(--accent)}
+.section-title{font-family:'Syne','Arial Black',sans-serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:800;letter-spacing:-0.02em;margin-bottom:3rem;line-height:1.1}
+
+.projects-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.project-card{background:var(--bg2);border:1px solid var(--border);padding:0;position:relative;overflow:hidden;transition:border-color 0.4s,transform 0.4s;cursor:pointer}
+.project-card:hover{border-color:var(--accent);transform:translateY(-4px)}
+.project-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent),var(--accent2));transform:scaleX(0);transform-origin:left;transition:transform 0.4s}
+.project-card:hover::after{transform:scaleX(1)}
+.project-img-wrap{position:relative;overflow:hidden;height:180px}
+.project-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform 0.6s,filter 0.4s;filter:brightness(0.8) saturate(0.85)}
+.project-card:hover .project-img-wrap img{transform:scale(1.06);filter:brightness(1) saturate(1.1)}
+.project-img-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 30%,rgba(10,10,10,0.92) 100%);z-index:1}
+.project-img-tag{position:absolute;top:0.75rem;left:0.75rem;z-index:2;font-size:0.58rem;padding:0.25rem 0.65rem;background:rgba(10,10,10,0.7);border:1px solid rgba(192,132,252,0.5);color:var(--accent);letter-spacing:0.08em;backdrop-filter:blur(8px)}
+.project-body{padding:1.25rem 1.5rem 1.5rem}
+.project-name{font-family:'Syne','Arial Black',sans-serif;font-size:1.05rem;font-weight:700;margin-bottom:0.5rem;line-height:1.2}
+.project-desc{font-size:0.73rem;color:var(--muted);line-height:1.7;margin-bottom:0.75rem}
+.project-impact{font-size:0.68rem;color:var(--green);margin-bottom:0.75rem;padding:0.35rem 0.7rem;background:rgba(74,222,128,0.06);border-left:2px solid var(--green)}
+.project-stack{display:flex;flex-wrap:wrap;gap:0.35rem}
+.stack-tag{font-size:0.58rem;padding:0.2rem 0.5rem;background:var(--bg3);color:var(--muted);border:1px solid var(--border);transition:border-color 0.2s,color 0.2s}
+.project-card:hover .stack-tag{border-color:rgba(192,132,252,0.3);color:var(--text)}
+.project-link{position:absolute;top:0.75rem;right:0.75rem;z-index:3;font-size:0.75rem;width:28px;height:28px;display:flex;align-items:center;justify-content:center;background:rgba(10,10,10,0.7);border:1px solid rgba(255,255,255,0.2);color:var(--text);text-decoration:none;transition:all 0.2s;backdrop-filter:blur(8px)}
+.project-link:hover{background:var(--accent);color:#000;border-color:var(--accent)}
+
+.exp-list{display:flex;flex-direction:column;gap:1px;background:var(--border)}
+.exp-item{background:var(--bg);padding:2rem;display:grid;grid-template-columns:200px 1fr;gap:2rem;transition:background 0.2s;cursor:pointer}
+.exp-item:hover{background:var(--bg2)}
+.exp-date{font-size:0.7rem;color:var(--muted);letter-spacing:0.05em;padding-top:0.2rem}
+.exp-role{font-family:'Syne','Arial Black',sans-serif;font-size:1rem;font-weight:700;margin-bottom:0.25rem}
+.exp-company{font-size:0.75rem;color:var(--accent);margin-bottom:0.75rem}
+.exp-desc{font-size:0.75rem;color:var(--muted);line-height:1.7}
+.exp-badge{display:inline-block;font-size:0.6rem;padding:0.2rem 0.6rem;background:rgba(192,132,252,0.1);border:1px solid rgba(192,132,252,0.3);color:var(--accent);letter-spacing:0.05em;margin-top:0.5rem}
+
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+.skill-group{background:var(--bg);padding:2rem}
+.skill-group-name{font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem}
+.skill-items{display:flex;flex-direction:column;gap:0.5rem}
+.skill-item{font-size:0.75rem;color:var(--muted);display:flex;align-items:center;gap:0.5rem}
+.skill-item::before{content:'—';color:var(--border)}
+
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.contact-text{font-size:0.85rem;color:var(--muted);line-height:1.8;margin-bottom:2rem}
+.contact-links{display:flex;flex-direction:column;gap:1rem}
+.contact-link{display:flex;align-items:center;gap:1rem;padding:1rem 1.25rem;background:var(--bg2);border:1px solid var(--border);text-decoration:none;color:var(--text);transition:all 0.2s;font-size:0.75rem}
+.contact-link:hover{border-color:var(--accent);color:var(--accent)}
+.contact-link-label{font-size:0.6rem;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;display:block;margin-bottom:2px}
+
+footer{padding:2rem 4rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.footer-text{font-size:0.7rem;color:var(--muted)}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){.hero-left>*{animation:fadeUp 0.6s ease both}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.hero-left > *{animation:fadeUp 0.6s ease both}
+.hero-tag{animation-delay:0.1s}
+.hero-name{animation-delay:0.2s}
+.hero-tagline{animation-delay:0.3s}
+.hero-cta{animation-delay:0.4s}
+.hero-right{animation:fadeUp 0.6s ease 0.5s both}
+
+@media(max-width:768px){
+nav{padding:1rem 1.5rem}
+section{padding:6rem 1.5rem 3rem}
+.hero{grid-template-columns:1fr;gap:2rem}
+.projects-grid{grid-template-columns:1fr}
+.skills-grid{grid-template-columns:1fr}
+.contact-grid{grid-template-columns:1fr}
+.exp-item{grid-template-columns:1fr}
+footer{flex-direction:column;gap:1rem;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav>
+  <div class="nav-logo">SJ</div>
+  <div class="nav-links">
+    <a href="#projects">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="home" style="padding-top:0">
+  <div class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">Available for opportunities</div>
+      <h1 class="hero-name"><span>Sarika Jivrajika</span></h1>
+      <p class="hero-tagline">
+        I don't build projects to add to a resume.<br>
+        I build <strong>products</strong> — things that solve real problems,<br>
+        run in production, and reach real users.<br><br>
+        <strong>Full Stack · GenAI · ML</strong> — all three, not just one.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">See My Work</a>
+        <a href="#contact" class="btn-secondary">Let's Connect</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-card">
+        <div class="status-line">
+          <div class="status-dot"></div>
+          Currently interning · HiDevs US · GenAI
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><div class="stat-num">3</div><div class="stat-label">Internships</div></div>
+          <div class="stat"><div class="stat-num">4</div><div class="stat-label">Products Shipped</div></div>
+          <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Technologies</div></div>
+          <div class="stat"><div class="stat-num">'27</div><div class="stat-label">Graduating</div></div>
+        </div>
+        <div class="tech-pills">
+          <span class="pill">React</span><span class="pill">Node.js</span><span class="pill">Express</span>
+          <span class="pill">MongoDB</span><span class="pill">Python</span><span class="pill">Java</span>
+          <span class="pill">LangChain</span><span class="pill">LLaMA 3.3</span>
+          <span class="pill">FastAPI</span><span class="pill">Docker</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-tag">What I've shipped</div>
+  <h2 class="section-title">Products,<br>Not Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <a href="https://github.com/Sarika-stack23/Advanced-Mathematics-Assistant" class="project-link" target="_blank">↗</a>
+      <div class="project-img-wrap">
+        <img src="math.png" alt="Advanced Mathematics Assistant"/>
+        <div class="project-img-overlay"></div>
+        <div class="project-img-tag">01 · AI · Live & Deployed</div>
+      </div>
+      <div class="project-body">
+        <div class="project-name">Advanced Mathematics Assistant</div>
+        <div class="project-desc">Full AI Math Platform — image upload, PDF support, dark/light mode, copy answer, edit options, graph plotting, symbolic computation. Covers all topics from Class 1 to JEE Advanced.</div>
+        <div class="project-impact">Live & deployed · Real users · 10+ features · Self-built & self-deployed</div>
+        <div class="project-stack">
+          <span class="stack-tag">LLaMA 3.3</span><span class="stack-tag">Groq</span><span class="stack-tag">LangChain</span>
+          <span class="stack-tag">RAG</span><span class="stack-tag">SymPy</span><span class="stack-tag">Python</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <a href="https://github.com/Sarika-stack23/Feedback-Analyser" class="project-link" target="_blank">↗</a>
+      <div class="project-img-wrap">
+        <img src="feedback.png" alt="Feedback Analyser"/>
+        <div class="project-img-overlay"></div>
+        <div class="project-img-tag">02 · NLP · Dockerised</div>
+      </div>
+      <div class="project-body">
+        <div class="project-name">Feedback Analyser</div>
+        <div class="project-desc">AI-powered app review intelligence — sentiment analysis, trend detection, issue prioritisation and automated PDF reports.</div>
+        <div class="project-impact">378 reviews processed · Real Spotify data · Production-ready</div>
+        <div class="project-stack">
+          <span class="stack-tag">HuggingFace</span><span class="stack-tag">FastAPI</span>
+          <span class="stack-tag">Docker</span><span class="stack-tag">NLP</span><span class="stack-tag">Python</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <a href="https://github.com/Sarika-stack23/Healthcare-booking-platform" class="project-link" target="_blank">↗</a>
+      <div class="project-img-wrap">
+        <img src="healthcare.png" alt="Healthcare Booking Platform"/>
+        <div class="project-img-overlay"></div>
+        <div class="project-img-tag">03 · Full Stack · TypeScript</div>
+      </div>
+      <div class="project-body">
+        <div class="project-name">Healthcare Booking Platform</div>
+        <div class="project-desc">End-to-end appointment booking system — doctor discovery, patient dashboard, and booking management. Fully typed TypeScript across the stack.</div>
+        <div class="project-impact">Full stack · Doctor + patient flows · TypeScript end-to-end</div>
+        <div class="project-stack">
+          <span class="stack-tag">React</span><span class="stack-tag">TypeScript</span>
+          <span class="stack-tag">Node.js</span><span class="stack-tag">Express</span><span class="stack-tag">MongoDB</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card">
+      <a href="https://github.com/Sarika-stack23/Intelligent-Resume-Analyzer-Hidev" class="project-link" target="_blank">↗</a>
+      <div class="project-img-wrap">
+        <img src="resume.png" alt="Intelligent Resume Analyzer"/>
+        <div class="project-img-overlay"></div>
+        <div class="project-img-tag">04 · AI Career Platform · 8 Features</div>
+      </div>
+      <div class="project-body">
+        <div class="project-name">Intelligent Resume Analyzer</div>
+        <div class="project-desc">AI-powered career platform — ATS scoring, resume rewriting, cover letters, interview prep, skill roadmap & job matcher.</div>
+        <div class="project-impact">Built at HiDevs · 8 AI-powered features · LLM-powered</div>
+        <div class="project-stack">
+          <span class="stack-tag">LangChain</span><span class="stack-tag">Groq</span>
+          <span class="stack-tag">Streamlit</span><span class="stack-tag">Python</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="experience">
+  <div class="section-tag">Where I've worked</div>
+  <h2 class="section-title">Experience</h2>
+  <div class="exp-list">
+    <div class="exp-item">
+      <div class="exp-date">Feb 2026 — Present</div>
+      <div>
+        <div class="exp-role">GenAI Developer Intern</div>
+        <div class="exp-company">HiDevs (Just GenAI, Inc.) · US-based AI Startup</div>
+        <div class="exp-desc">Building production-level GenAI products with experienced AI professionals. Not tutorials. Not demos. Real products used by real people.</div>
+        <span class="exp-badge">Currently Active</span>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-date">Jan 2025 — Mar 2025</div>
+      <div>
+        <div class="exp-role">Python Programming Intern</div>
+        <div class="exp-company">MotionCut</div>
+        <div class="exp-desc">6-week project-based intensive. Real Python projects shipped end-to-end, not just exercises.</div>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div class="exp-date">Jan 2024 — Apr 2024</div>
+      <div>
+        <div class="exp-role">Machine Learning Intern</div>
+        <div class="exp-company">1Stop.ai × IIT Bhubaneswar</div>
+        <div class="exp-desc">Built Diabetes Prediction ML model end-to-end. Supervised learning, Scikit-learn, data preprocessing and model evaluation. Certified by IIT Bhubaneswar.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-tag">What I work with</div>
+  <h2 class="section-title">Tech Stack</h2>
+  <div class="skills-grid">
+    <div class="skill-group">
+      <div class="skill-group-name">Frontend</div>
+      <div class="skill-items">
+        <div class="skill-item">React.js</div>
+        <div class="skill-item">JavaScript · TypeScript</div>
+        <div class="skill-item">HTML5 · CSS3</div>
+        <div class="skill-item">Bootstrap</div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-name">Backend & Database</div>
+      <div class="skill-items">
+        <div class="skill-item">Node.js · Express</div>
+        <div class="skill-item">MongoDB · SQL</div>
+        <div class="skill-item">FastAPI · REST APIs</div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-name">AI · ML · GenAI</div>
+      <div class="skill-items">
+        <div class="skill-item">LangChain · LLaMA 3.3</div>
+        <div class="skill-item">Groq · RAG · HuggingFace</div>
+        <div class="skill-item">Scikit-learn · NLP</div>
+        <div class="skill-item">Streamlit</div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-name">Core CS</div>
+      <div class="skill-items">
+        <div class="skill-item">Java · OOP</div>
+        <div class="skill-item">DSA · Algorithms</div>
+        <div class="skill-item">LeetCode daily</div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-name">Tools & Deploy</div>
+      <div class="skill-items">
+        <div class="skill-item">Git · GitHub</div>
+        <div class="skill-item">Docker · Railway</div>
+        <div class="skill-item">VS Code</div>
+      </div>
+    </div>
+    <div class="skill-group">
+      <div class="skill-group-name">Learning</div>
+      <div class="skill-items">
+        <div class="skill-item">System Design</div>
+        <div class="skill-item">Kubernetes</div>
+        <div class="skill-item">Advanced GenAI · Agents</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-tag">Get in touch</div>
+  <h2 class="section-title">Let's Build<br>Something Great</h2>
+  <div class="contact-grid">
+    <div>
+      <p class="contact-text">
+        Actively seeking Full-Time & Internship roles in<br>
+        Full Stack · Software Engineering · AI/ML — 2026.<br><br>
+        Most freshers pick one lane.<br>
+        I ship across all three — web, AI, and backend.<br><br>
+        Let's talk.
+      </p>
+      <div class="contact-links">
+        <a href="/cdn-cgi/l/email-protection#bad0d3ccc8dbd0d3d1dbc9dbc8d3d1db888a8a8ffaddd7dbd3d694d9d5d7" class="contact-link">
+          <div><span class="contact-link-label">Email</span><span class="__cf_email__" data-cfemail="076d6e7175666d6e6c667466756e6c663537373247606a666e6b2964686a">[email&#160;protected]</span></div>
+        </a>
+        <a href="https://www.linkedin.com/in/sarika-jivrajika-69b86228a/" target="_blank" class="contact-link">
+          <div><span class="contact-link-label">LinkedIn</span>sarika-jivrajika</div>
+        </a>
+        <a href="https://github.com/Sarika-stack23" target="_blank" class="contact-link">
+          <div><span class="contact-link-label">GitHub</span>Sarika-stack23</div>
+        </a>
+      </div>
+    </div>
+    <div style="background:var(--bg2);border:1px solid var(--border);padding:2rem">
+      <div style="font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);margin-bottom:1.5rem">Open to</div>
+      <div style="display:flex;flex-direction:column;gap:0.75rem">
+        <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.8rem"><span style="color:var(--green)">✓</span>Full Stack Development</div>
+        <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.8rem"><span style="color:var(--green)">✓</span>Software Engineering</div>
+        <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.8rem"><span style="color:var(--green)">✓</span>AI / ML Engineering</div>
+        <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.8rem"><span style="color:var(--green)">✓</span>GenAI Development</div>
+        <div style="display:flex;align-items:center;gap:0.75rem;font-size:0.8rem"><span style="color:var(--green)">✓</span>Full-Time & Internship</div>
+      </div>
+      <div style="margin-top:2rem;padding-top:2rem;border-top:1px solid var(--border);font-size:0.7rem;color:var(--muted);font-style:italic;line-height:1.7">
+        "I don't build projects to add to a resume. I build products that solve real problems and reach real users. That's the difference."
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-text">© 2026 Sarika Jivrajika · Bengaluru, India</div>
+  <div class="footer-text">Built with purpose, not just code.</div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+const cursor=document.getElementById('cursor');
+const ring=document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  curs
