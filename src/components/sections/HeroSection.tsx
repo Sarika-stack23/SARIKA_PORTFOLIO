@@ -43,7 +43,7 @@ export function HeroSection() {
           transition={{ duration: 0.7, delay: 0.4, ease: "easeOut" }}
           className="text-lg md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-10 leading-relaxed"
         >
-          Hi, I&apos;m <strong className="text-foreground">Sarika Jivrajika</strong>. I architect sophisticated AI agents and scalable full-stack applications. Winner of India&apos;s First AI Agent Builders Award 2026.
+          Hi, I&apos;m <strong className="text-foreground">Sarika Jivrajika</strong>. I architect sophisticated AI agents and scalable full-stack applications. 3rd Place Winner of India&apos;s First AI Agent Builders Award 2026.
         </motion.p>
 
         <motion.div
