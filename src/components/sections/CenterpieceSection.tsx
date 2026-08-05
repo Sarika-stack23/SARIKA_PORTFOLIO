@@ -93,108 +93,15 @@ export function CenterpieceSection() {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="relative h-[600px] rounded-2xl glass-card overflow-hidden border border-border/50 p-1 flex items-center justify-center bg-gradient-to-br from-background to-card"
+            className="relative h-[600px] rounded-2xl glass-card overflow-hidden border border-border/50 group"
           >
-            {/* Abstract Diagram Representation */}
-            <div className="absolute inset-0 bg-grid opacity-20"></div>
-            
-            <div className="relative z-10 w-full h-full flex flex-col items-center justify-center p-8">
-              <div className="text-center mb-10">
-                <div className="inline-block px-4 py-1.5 rounded-full bg-primary/20 text-primary border border-primary/30 font-mono text-sm shadow-[0_0_15px_rgba(var(--primary),0.3)]">
-                  USER INPUT: &quot;Solve ∫ x² dx&quot;
-                </div>
-              </div>
-
-              <div className="flex w-full max-w-md justify-between items-center relative">
-                {/* Connecting Lines */}
-                <svg className="absolute top-1/2 left-0 w-full h-24 -translate-y-1/2 z-0" style={{ overflow: 'visible' }}>
-                  <motion.path 
-                    d="M 40 0 C 100 0, 150 80, 200 80" 
-                    fill="transparent" 
-                    stroke="var(--color-primary)" 
-                    strokeWidth="2"
-                    strokeDasharray="5,5"
-                    initial={{ pathLength: 0 }}
-                    whileInView={{ pathLength: 1 }}
-                    transition={{ duration: 1.5, repeat: Infinity }}
-                  />
-                  <motion.path 
-                    d="M 40 0 C 100 0, 150 -80, 200 -80" 
-                    fill="transparent" 
-                    stroke="var(--color-secondary)" 
-                    strokeWidth="2"
-                    strokeDasharray="5,5"
-                    initial={{ pathLength: 0 }}
-                    whileInView={{ pathLength: 1 }}
-                    transition={{ duration: 1.5, repeat: Infinity, delay: 0.2 }}
-                  />
-                  <motion.path 
-                    d="M 280 80 C 330 80, 360 0, 420 0" 
-                    fill="transparent" 
-                    stroke="var(--color-primary)" 
-                    strokeWidth="2"
-                    strokeDasharray="5,5"
-                    initial={{ pathLength: 0 }}
-                    whileInView={{ pathLength: 1 }}
-                    transition={{ duration: 1.5, repeat: Infinity, delay: 0.4 }}
-                  />
-                  <motion.path 
-                    d="M 280 -80 C 330 -80, 360 0, 420 0" 
-                    fill="transparent" 
-                    stroke="var(--color-secondary)" 
-                    strokeWidth="2"
-                    strokeDasharray="5,5"
-                    initial={{ pathLength: 0 }}
-                    whileInView={{ pathLength: 1 }}
-                    transition={{ duration: 1.5, repeat: Infinity, delay: 0.6 }}
-                  />
-                </svg>
-
-                {/* Nodes */}
-                <motion.div 
-                  className="z-10 w-20 h-20 rounded-2xl glass flex flex-col items-center justify-center border-primary/50 shadow-[0_0_20px_rgba(var(--primary),0.2)]"
-                  animate={{ y: [-5, 5, -5] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                >
-                  <span className="text-xs font-bold">PLANNER</span>
-                </motion.div>
-
-                <div className="flex flex-col gap-12 z-10">
-                  <motion.div 
-                    className="w-20 h-20 rounded-2xl glass flex flex-col items-center justify-center border-secondary/50 shadow-[0_0_20px_rgba(var(--secondary),0.2)]"
-                    animate={{ x: [-5, 5, -5] }}
-                    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                  >
-                    <span className="text-xs font-bold">RAG</span>
-                  </motion.div>
-                  <motion.div 
-                    className="w-20 h-20 rounded-2xl glass flex flex-col items-center justify-center border-accent-foreground/50 shadow-[0_0_20px_rgba(var(--accent-foreground),0.2)]"
-                    animate={{ x: [5, -5, 5] }}
-                    transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-                  >
-                    <span className="text-xs font-bold">SOLVER</span>
-                  </motion.div>
-                </div>
-
-                <motion.div 
-                  className="z-10 w-20 h-20 rounded-2xl glass flex flex-col items-center justify-center border-primary/50 shadow-[0_0_20px_rgba(var(--primary),0.2)]"
-                  animate={{ y: [5, -5, 5] }}
-                  transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-                >
-                  <span className="text-xs font-bold">VERIFY</span>
-                </motion.div>
-              </div>
-
-              <div className="mt-12 text-center">
-                <div className="inline-block px-4 py-2 rounded-lg bg-green-500/10 text-green-500 border border-green-500/30 font-mono text-sm shadow-[0_0_15px_rgba(34,197,94,0.2)]">
-                  OUTPUT: &quot;x³/3 + C&quot;
-                </div>
-              </div>
-              
-              <div className="absolute bottom-4 left-0 w-full text-center text-xs text-muted-foreground font-mono opacity-50">
-                LangGraph State Machine Orchestration
-              </div>
-            </div>
+            <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-500 z-10 pointer-events-none"></div>
+            <Image 
+              src="/images/math_solver.png"
+              alt="Agentic Math Solver Dashboard"
+              fill
+              className="object-cover transition-transform duration-700 group-hover:scale-105"
+            />
           </motion.div>
         </div>
       </div>

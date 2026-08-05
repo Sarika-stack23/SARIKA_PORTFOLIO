@@ -152,29 +152,14 @@ export function CaseStudiesSection() {
 
               {/* Project Visual Presentation */}
               <div className="w-full lg:w-1/2">
-                <div className={`relative w-full aspect-[4/3] rounded-2xl glass-card overflow-hidden bg-gradient-to-br ${project.color} flex items-center justify-center group`}>
-                  <div className="absolute inset-0 bg-grid opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
-                  
-                  {/* Abstract UI Representation */}
-                  <motion.div 
-                    className="relative z-10 w-[80%] h-[70%] glass rounded-xl border border-white/20 shadow-2xl overflow-hidden flex flex-col"
-                    whileHover={{ y: -10, rotateX: 5 }}
-                    transition={{ type: "spring", stiffness: 100 }}
-                  >
-                    <div className="h-8 border-b border-white/10 flex items-center px-4 gap-2 bg-background/50">
-                      <div className="w-3 h-3 rounded-full bg-red-500/80"></div>
-                      <div className="w-3 h-3 rounded-full bg-yellow-500/80"></div>
-                      <div className="w-3 h-3 rounded-full bg-green-500/80"></div>
-                    </div>
-                    <div className="flex-1 p-6 flex flex-col gap-4">
-                      <div className="w-1/3 h-6 bg-primary/20 rounded-md"></div>
-                      <div className="w-full h-24 glass rounded-lg border border-white/5"></div>
-                      <div className="flex gap-4">
-                        <div className="w-1/2 h-24 glass rounded-lg border border-white/5"></div>
-                        <div className="w-1/2 h-24 glass rounded-lg border border-white/5"></div>
-                      </div>
-                    </div>
-                  </motion.div>
+                <div className={`relative w-full aspect-[4/3] rounded-2xl glass-card overflow-hidden bg-gradient-to-br ${project.color} flex items-center justify-center group border border-border/50`}>
+                  <Image 
+                    src={project.image} 
+                    alt={project.title}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500"></div>
                 </div>
               </div>
             </motion.div>
