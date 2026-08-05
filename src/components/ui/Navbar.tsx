@@ -9,7 +9,7 @@ import Link from "next/link";
 
 const navLinks = [
   { name: "About", href: "#about" },
-  { name: "Work", href: "#work" },
+  { name: "Work", href: "#projects" },
   { name: "Experience", href: "#experience" },
   { name: "Contact", href: "#contact" },
 ];
