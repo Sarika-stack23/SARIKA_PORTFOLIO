@@ -7,7 +7,7 @@ A modern, highly-interactive, and premium personal portfolio built for **Sarika 
 This portfolio is designed to showcase engineering thinking, architecture decisions, and problem-solving through storytelling rather than just generic project cards.
 
 ## 🚀 Live Demo
-*(Insert Live URL Here Once Deployed)*
+[https://sarikaportfoliorepo.vercel.app](https://sarikaportfoliorepo.vercel.app)
 
 ## 🛠️ Technology Stack
 This project is built with a focus on performance, aesthetics, and modern web standards:
