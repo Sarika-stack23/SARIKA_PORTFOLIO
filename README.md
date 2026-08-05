@@ -1,6 +1,6 @@
 # Sarika Jivrajika | Premium Developer Portfolio
 
-![Portfolio Preview](https://raw.githubusercontent.com/Sarika-stack23/SARIKA_PORTFOLIO/main/public/images/math_solver.png?v=2)
+![Portfolio Preview](https://raw.githubusercontent.com/Sarika-stack23/SARIKA_PORTFOLIO/main/public/images/math_solver.png?v=3)
 
 A modern, highly-interactive, and premium personal portfolio built for **Sarika Jivrajika**, an Award-Winning AI Agent Builder and Full-Stack Developer. 
 
