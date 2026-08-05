@@ -22,7 +22,7 @@ const experiences = [
     id: 2,
     role: "Generative AI Developer Intern",
     company: "HiDevs",
-    period: "Feb 2024 – Present",
+    period: "Feb 2024 – Apr 2024",
     location: "Remote",
     description: [
       "Worked on a daily prompt-driven development cycle, completing 4 end-to-end Generative AI projects over 4 sprints.",
