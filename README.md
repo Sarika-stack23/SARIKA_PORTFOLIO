@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sarika Jivrajika | Premium Developer Portfolio
 
-## Getting Started
+![Portfolio Preview](./public/images/math_solver.png)
 
-First, run the development server:
+A modern, highly-interactive, and premium personal portfolio built for **Sarika Jivrajika**, an Award-Winning AI Agent Builder and Full-Stack Developer. 
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This portfolio is designed to showcase engineering thinking, architecture decisions, and problem-solving through storytelling rather than just generic project cards.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Live Demo
+*(Insert Live URL Here Once Deployed)*
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Technology Stack
+This project is built with a focus on performance, aesthetics, and modern web standards:
+- **Framework**: [Next.js 15 (App Router)](https://nextjs.org/)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Icons**: [Lucide React](https://lucide.dev/) & React Icons
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ✨ Key Features
+- **Agentic Math Solver Centerpiece**: A bespoke animated LangGraph state machine visualization demonstrating advanced AI orchestration (`PLANNER -> RAG -> SOLVER -> VERIFY`).
+- **Premium Glassmorphism UI**: High-end translucent cards, subtle glowing gradients, and dynamic background grids.
+- **Dynamic Animations**: Scroll-triggered animations, hover micro-interactions, and reactive layouts using Framer Motion.
+- **Fully Responsive**: Mobile-first design that scales beautifully to 4K desktop displays.
+- **Dark/Light Mode**: Full theme support with a seamless toggle.
+- **SEO Optimized**: Metadata, semantic HTML, and fast loading times.
 
-## Learn More
+## 💻 Local Development
 
-To learn more about Next.js, take a look at the following resources:
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Sarika-stack23/SARIKA_PORTFOLIO.git
+   cd SARIKA_PORTFOLIO
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
 
-## Deploy on Vercel
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📁 Project Structure
+- `/src/components/sections` - Core page sections (Hero, Experience, Case Studies, etc.)
+- `/src/components/ui` - Reusable UI components (Buttons, Navbar, Section Headings)
+- `/src/app` - Next.js App Router pages and layouts
+- `/public` - Static assets, images, and resume
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🏆 Featured Projects Highlighted
+1. **Agentic Math Solver**: LangGraph multi-agent AI tutor with sandboxed MCP execution.
+2. **MedAILockr**: Healthcare appointment platform with Mongoose unique indexing.
+3. **FinTrack**: Interactive personal finance dashboard with reactive charts.
+4. **CoWorkSpace**: Real-time MERN stack application with Socket.io.
+
+## 🤝 Connect
+- **GitHub**: [@Sarika-stack23](https://github.com/Sarika-stack23)
+- **LinkedIn**: [Sarika Jivrajika](https://www.linkedin.com/in/sarika-jivrajika-69b86228a/)
+
+---
+*Built with passion and Next.js.*

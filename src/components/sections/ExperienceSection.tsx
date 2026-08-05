@@ -63,9 +63,9 @@ export function ExperienceSection() {
           subtitle="Building products and leading engineering initiatives across multiple internships." 
         />
 
-        <div className="relative mt-16">
-          {/* Vertical Line */}
-          <div className="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 top-0 bottom-0 w-px bg-border/50"></div>
+        <div className="relative mt-16 pl-4 md:pl-0">
+          {/* Vertical Line on the left for desktop, left for mobile */}
+          <div className="absolute left-4 md:left-8 top-0 bottom-0 w-px bg-gradient-to-b from-primary/50 via-primary/20 to-transparent"></div>
 
           <div className="space-y-12 relative">
             {experiences.map((exp, index) => (
@@ -75,34 +75,40 @@ export function ExperienceSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
-                className={`flex flex-col md:flex-row gap-8 items-center ${
-                  index % 2 === 0 ? "md:flex-row-reverse" : ""
-                }`}
+                className="relative flex flex-col md:flex-row gap-8 items-start md:pl-24"
               >
                 {/* Timeline Dot */}
-                <div className="absolute left-0 md:left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary border-4 border-background shadow-[0_0_10px_rgba(var(--primary),0.5)] z-10"></div>
+                <div className="absolute left-0 md:left-8 transform -translate-x-1/2 mt-8 w-4 h-4 rounded-full bg-primary border-4 border-background shadow-[0_0_15px_rgba(var(--primary),0.8)] z-10 hidden md:block"></div>
+                <div className="absolute left-0 transform -translate-x-1/2 mt-8 w-3 h-3 rounded-full bg-primary border-2 border-background shadow-[0_0_10px_rgba(var(--primary),0.8)] z-10 md:hidden"></div>
 
-                {/* Content */}
-                <div className={`w-full md:w-1/2 pl-8 md:pl-0 ${index % 2 === 0 ? "md:pl-12" : "md:pr-12 md:text-right"}`}>
-                  <div className="glass-card p-6 rounded-2xl relative group hover:border-primary/50 transition-colors duration-300">
-                    <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity rounded-2xl pointer-events-none"></div>
+                {/* Full-width Content Card */}
+                <div className="w-full pl-6 md:pl-0">
+                  <div className="glass-card p-8 md:p-10 rounded-2xl relative group hover:border-primary/50 transition-all duration-500 hover:shadow-[0_0_30px_rgba(var(--primary),0.1)] overflow-hidden">
+                    {/* Glowing background gradient on hover */}
+                    <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-secondary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl pointer-events-none"></div>
                     
-                    <h3 className="text-2xl font-bold text-foreground mb-1">{exp.role}</h3>
-                    <h4 className="text-xl text-primary font-medium mb-4">{exp.company}</h4>
-                    
-                    <div className={`flex flex-wrap gap-4 text-sm text-muted-foreground mb-6 ${index % 2 !== 0 ? "md:justify-end" : ""}`}>
-                      <div className="flex items-center gap-1">
-                        <Calendar className="w-4 h-4" /> {exp.period}
+                    <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 pb-6 border-b border-border/50">
+                      <div>
+                        <h3 className="text-2xl md:text-3xl font-bold text-foreground mb-2 group-hover:text-primary transition-colors">{exp.role}</h3>
+                        <h4 className="text-xl text-muted-foreground font-medium">{exp.company}</h4>
                       </div>
-                      <div className="flex items-center gap-1">
-                        <MapPin className="w-4 h-4" /> {exp.location}
+                      
+                      <div className="flex flex-col md:items-end gap-2 text-sm font-mono text-muted-foreground bg-secondary/10 p-3 rounded-lg border border-secondary/20">
+                        <div className="flex items-center gap-2">
+                          <Calendar className="w-4 h-4 text-primary" /> 
+                          <span className="text-primary">{exp.period}</span>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <MapPin className="w-4 h-4" /> {exp.location}
+                        </div>
                       </div>
                     </div>
 
-                    <ul className={`space-y-3 ${index % 2 !== 0 ? "md:text-right" : "text-left"}`}>
+                    <ul className="space-y-4 relative z-10">
                       {exp.description.map((item, i) => (
-                        <li key={i} className="text-muted-foreground">
-                          {item}
+                        <li key={i} className="text-lg text-muted-foreground leading-relaxed flex items-start gap-3">
+                          <span className="text-primary mt-1.5">•</span>
+                          <span>{item}</span>
                         </li>
                       ))}
                     </ul>
