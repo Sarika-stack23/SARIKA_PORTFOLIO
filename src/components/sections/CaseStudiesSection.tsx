@@ -89,7 +89,7 @@ export function CaseStudiesSection() {
     <section id="projects" className="py-24 bg-card/30 relative">
       <div className="container mx-auto px-4">
         <SectionHeading 
-          title="Case Studies" 
+          title="Featured Engineering Works" 
           subtitle="Deep dives into production-grade applications highlighting architecture and problem-solving." 
         />
 
