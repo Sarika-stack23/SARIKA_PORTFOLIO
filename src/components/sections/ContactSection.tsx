@@ -60,10 +60,6 @@ export function ContactSection() {
               <span className="sr-only">Instagram</span>
               <FaInstagram className="w-6 h-6" />
             </Link>
-            <Link href="/resume.pdf" target="_blank" className="text-muted-foreground hover:text-secondary transition-colors">
-              <span className="sr-only">Resume</span>
-              <FileText className="w-6 h-6" />
-            </Link>
           </div>
         </motion.div>
       </div>

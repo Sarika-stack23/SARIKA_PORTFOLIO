@@ -6,7 +6,7 @@ import { ThemeProvider } from "@/components/providers/theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sarika Jivrajika | AI & Full-Stack Developer",
+  title: "Sarika Jivrajika - Portfolio",
   description: "Portfolio of Sarika Jivrajika, AI Agent Builder & Full-Stack Developer.",
 };
 

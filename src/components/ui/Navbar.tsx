@@ -41,9 +41,9 @@ export function Navbar() {
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
-            className="text-xl font-bold bg-primary/10 text-primary w-10 h-10 flex items-center justify-center rounded-xl border border-primary/20 shadow-[0_0_10px_rgba(var(--primary),0.2)]"
+            className="text-2xl font-bold tracking-tighter"
           >
-            SJ
+            Sarika
           </motion.div>
         </Link>
 
