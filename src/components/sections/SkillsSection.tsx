@@ -71,7 +71,7 @@ export function SkillsSection() {
   };
 
   return (
-    <section className="py-24 bg-card/30">
+    <section id="skills" className="py-24 bg-card/30">
       <div className="container mx-auto px-4">
         <SectionHeading 
           title="Skills & Achievements" 

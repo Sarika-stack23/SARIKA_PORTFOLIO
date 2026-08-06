@@ -123,6 +123,37 @@ export function HeroSection() {
                   priority
                 />
               </div>
+
+              {/* Floating Badges */}
+              <motion.div 
+                initial={{ opacity: 0, scale: 0 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 1, duration: 0.5, type: "spring" }}
+                className="absolute top-12 -right-4 lg:-right-12 glass-card px-4 py-3 rounded-2xl border border-primary/30 shadow-[0_0_20px_rgba(var(--primary),0.2)] flex items-center gap-3"
+              >
+                <div className="bg-yellow-500/20 p-2 rounded-full">
+                  <span className="text-xl">🏆</span>
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Achievement</span>
+                  <span className="text-sm font-bold">3rd Place AI Award</span>
+                </div>
+              </motion.div>
+
+              <motion.div 
+                initial={{ opacity: 0, scale: 0 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 1.2, duration: 0.5, type: "spring" }}
+                className="absolute bottom-12 -left-4 lg:-left-12 glass-card px-4 py-3 rounded-2xl border border-primary/30 shadow-[0_0_20px_rgba(var(--primary),0.2)] flex items-center gap-3"
+              >
+                <div className="bg-blue-500/20 p-2 rounded-full">
+                  <span className="text-xl">💻</span>
+                </div>
+                <div className="flex flex-col">
+                  <span className="text-xs text-muted-foreground uppercase tracking-wider">Skill</span>
+                  <span className="text-sm font-bold">Full-Stack Dev</span>
+                </div>
+              </motion.div>
             </motion.div>
           </motion.div>
           
