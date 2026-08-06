@@ -81,7 +81,7 @@ export function Navbar() {
               </Button>
             )}
             <Button variant="glass" asChild>
-              <Link href="/resume.pdf" target="_blank">
+              <Link href="mailto:jivrajikasarika2005@gmail.com?subject=Request%20for%20Resume%20-%20Sarika%20Jivrajika&body=Hi%20Sarika%2C%0A%0AI%20would%20like%20to%20request%20your%20resume.%0A%0AThanks!" target="_blank">
                 Resume
               </Link>
             </Button>
@@ -130,8 +130,8 @@ export function Navbar() {
                 </Link>
               ))}
               <Button variant="glow" className="mt-4" asChild>
-                <Link href="/resume.pdf" target="_blank">
-                  Download Resume
+                <Link href="mailto:jivrajikasarika2005@gmail.com?subject=Request%20for%20Resume%20-%20Sarika%20Jivrajika&body=Hi%20Sarika%2C%0A%0AI%20would%20like%20to%20request%20your%20resume.%0A%0AThanks!" target="_blank">
+                  Request Resume
                 </Link>
               </Button>
             </div>
