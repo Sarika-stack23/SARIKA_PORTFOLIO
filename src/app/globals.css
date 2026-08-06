@@ -101,11 +101,13 @@
   * {
     @apply border-border;
   }
+
   body {
     @apply bg-background text-foreground selection:bg-primary/30 selection:text-primary-foreground;
     font-feature-settings: "rlig" 1, "calt" 1;
     overflow-x: hidden;
   }
+
   html {
     scroll-behavior: smooth;
   }
@@ -114,14 +116,20 @@
 /* Custom premium utilities */
 @layer utilities {
   .glass {
-    @apply bg-background/60 backdrop-blur-xl border border-border/50 shadow-lg;
+    @apply bg-white/70 dark:bg-background/60 backdrop-blur-xl border border-black/5 dark:border-border/50 shadow-lg;
   }
+
   .glass-card {
-    @apply bg-card/40 backdrop-blur-md border border-white/10 dark:border-white/5 shadow-xl;
+    @apply bg-white/50 dark:bg-card/40 backdrop-blur-md border border-black/5 dark:border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.06)] dark:shadow-xl;
   }
+
   .text-glow {
+    text-shadow: 0 0 20px color-mix(in srgb, var(--color-primary) 40%, transparent);
+  }
+  .dark .text-glow {
     text-shadow: 0 0 20px var(--color-primary);
   }
+
   .bg-grid {
     background-size: 40px 40px;
     background-image: linear-gradient(to right, color-mix(in srgb, var(--color-border) 50%, transparent) 1px, transparent 1px),
@@ -133,13 +141,16 @@
 ::-webkit-scrollbar {
   width: 8px;
 }
+
 ::-webkit-scrollbar-track {
   background: hsl(var(--background));
 }
+
 ::-webkit-scrollbar-thumb {
   background: hsl(var(--primary) / 0.3);
   border-radius: 4px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: hsl(var(--primary) / 0.5);
 }
