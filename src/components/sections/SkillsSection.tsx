@@ -9,14 +9,14 @@ const skillCategories = [
   {
     title: "Languages & Core",
     icon: <Code2 className="w-5 h-5" />,
-    skills: ["Java", "Python", "JavaScript", "TypeScript", "Data Structures", "OOP", "DBMS"],
+    skills: ["Java", "Python", "JavaScript", "TypeScript", "Data Structures", "Core OOPS", "DBMS"],
     color: "text-blue-500",
     bg: "bg-blue-500/10"
   },
   {
     title: "Frontend",
     icon: <Layout className="w-5 h-5" />,
-    skills: ["React.js", "Next.js", "Tailwind CSS", "Framer Motion", "HTML5", "CSS3"],
+    skills: ["React.js", "Tailwind CSS", "Framer Motion", "HTML5", "CSS3"],
     color: "text-purple-500",
     bg: "bg-purple-500/10"
   },
