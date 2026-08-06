@@ -52,7 +52,7 @@ export function ContactSection() {
               <span className="sr-only">GitHub</span>
               <FaGithub className="w-6 h-6" />
             </Link>
-            <Link href="https://wa.me/9102643832" target="_blank" className="text-muted-foreground hover:text-green-500 transition-colors">
+            <Link href="https://wa.me/919102643832" target="_blank" className="text-muted-foreground hover:text-green-500 transition-colors">
               <span className="sr-only">WhatsApp</span>
               <FaWhatsapp className="w-6 h-6" />
             </Link>
@@ -64,8 +64,15 @@ export function ContactSection() {
         </motion.div>
       </div>
 
-      <footer className="container mx-auto px-4 mt-24 pt-8 border-t border-border text-center text-muted-foreground text-sm">
-        <p>Designed and built by Sarika Jivrajika &copy; {new Date().getFullYear()}</p>
+      <footer className="container mx-auto px-4 mt-24 pt-8 border-t border-border text-center text-muted-foreground text-sm space-y-4">
+        <Link 
+          href="#" 
+          className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium"
+        >
+          <ArrowUpRight className="w-4 h-4 rotate-[-90deg]" />
+          Back to Top
+        </Link>
+        <p>Designed &amp; built by Sarika Jivrajika &copy; {new Date().getFullYear()}</p>
       </footer>
     </section>
   );

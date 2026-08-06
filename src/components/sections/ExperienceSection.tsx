@@ -8,9 +8,9 @@ import { Calendar, MapPin } from "lucide-react";
 const experiences = [
   {
     id: 1,
-    role: "Full-Stack Developer Intern",
+    role: "MERN Stack Intern",
     company: "Unified Mentor",
-    period: "Apr 2024 – Jul 2024",
+    period: "Apr 2026 – Jul 2026",
     location: "Remote",
     description: [
       "Designed and delivered 2 industry-level full-stack MERN applications, covering frontend, backend, database, authentication, and live deployment on Vercel.",
@@ -22,7 +22,7 @@ const experiences = [
     id: 2,
     role: "Generative AI Developer Intern",
     company: "HiDevs",
-    period: "Feb 2024 – Apr 2024",
+    period: "Feb 2026 – Apr 2026",
     location: "Remote",
     description: [
       "Worked on a daily prompt-driven development cycle, completing 4 end-to-end Generative AI projects over 4 sprints.",
@@ -34,7 +34,7 @@ const experiences = [
     id: 3,
     role: "Python Programming Intern",
     company: "MotionCut",
-    period: "Jan 2024 – Mar 2024",
+    period: "Jan 2025 – Mar 2025",
     location: "Remote",
     description: [
       "Shipped 3 Python automation scripts on a rolling 10-day cycle (all approved without revision).",

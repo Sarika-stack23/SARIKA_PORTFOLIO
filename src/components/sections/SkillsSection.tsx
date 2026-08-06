@@ -160,8 +160,8 @@ export function SkillsSection() {
                     <p className="text-muted-foreground">Jain University, Bengaluru</p>
                   </div>
                   <div className="text-right">
-                    <p className="font-bold text-secondary">CGPA: 8.89/10</p>
-                    <p className="text-sm text-muted-foreground">May 2027 (Expected)</p>
+                    <p className="font-bold text-secondary">CGPA: 8.95/10</p>
+                    <p className="text-sm text-muted-foreground">May 2027</p>
                   </div>
                 </div>
               </motion.div>

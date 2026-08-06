@@ -6,11 +6,11 @@ import { ThemeProvider } from "@/components/providers/theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sarika Jivrajika",
-  description: "Portfolio of Sarika Jivrajika, AI Agent Builder & Full-Stack Developer.",
+  title: "Sarika Jivrajika | Software Development Engineer",
+  description: "Portfolio of Sarika Jivrajika — Software Development Engineer, AI Builder, and Full-Stack Developer building production-grade applications.",
   openGraph: {
-    title: "Sarika Jivrajika | Portfolio",
-    description: "AI Agent Builder & Full-Stack Developer",
+    title: "Sarika Jivrajika | SDE Portfolio",
+    description: "Software Development Engineer building scalable, production-grade applications.",
     url: "https://sarika-jivrajika.vercel.app/",
     siteName: "Sarika Jivrajika",
     images: [
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sarika Jivrajika | Portfolio",
-    description: "AI Agent Builder & Full-Stack Developer",
+    title: "Sarika Jivrajika | SDE Portfolio",
+    description: "Software Development Engineer building scalable, production-grade applications.",
     images: ["/og-image.png"],
   },
 };
