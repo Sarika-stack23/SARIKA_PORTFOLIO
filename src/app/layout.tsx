@@ -6,7 +6,7 @@ import { ThemeProvider } from "@/components/providers/theme-provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Sarika Jivrajika | Software Development Engineer",
+  title: "Sarika Jivrajika",
   description: "Portfolio of Sarika Jivrajika — Software Development Engineer, AI Builder, and Full-Stack Developer building production-grade applications.",
   openGraph: {
     title: "Sarika Jivrajika | SDE Portfolio",
