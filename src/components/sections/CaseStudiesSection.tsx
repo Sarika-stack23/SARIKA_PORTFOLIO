@@ -29,7 +29,7 @@ const projects = [
         desc: "Full transparency with auto-expiring audit trails for all booking actions.",
       },
     ],
-    demoUrl: "https://healthcare-booking-platform-ten.vercel.app",
+    demoUrl: "https://healthcare-booking-platform-fron.vercel.app",
     githubUrl: "https://github.com/Sarika-stack23/Healthcare-booking-platform",
     color: "from-blue-500/20 to-purple-500/20",
     image: "/images/medailockr.png",

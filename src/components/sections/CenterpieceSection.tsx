@@ -75,7 +75,7 @@ export function CenterpieceSection() {
 
             <div className="flex flex-wrap gap-4">
               <Button variant="glow" asChild>
-                <Link href="https://advanced-math-ai.vercel.app" target="_blank">
+                <Link href="https://agentic-math-solver-frontend.vercel.app/" target="_blank">
                   <ExternalLink className="mr-2 h-4 w-4" /> Live Demo
                 </Link>
               </Button>
